@@ -6,7 +6,7 @@ While working on numerous projects, I identified common problems that were solve
 
 These include:
 
-* Diff
-* Content
-* Render
-* Prompt
+* [Diff](https://github.com/nikhilsbhat/common/wiki/Diff)
+* [Content](https://github.com/nikhilsbhat/common/wiki/Content)
+* [Render](https://github.com/nikhilsbhat/common/wiki/Renderer)
+* [Prompt](https://github.com/nikhilsbhat/common/wiki/Prompt)
