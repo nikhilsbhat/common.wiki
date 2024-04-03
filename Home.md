@@ -1,4 +1,4 @@
-Welcome to docs of common
+Welcome to the documentation for Common!
 
 This project includes several libraries that are useful for building your own projects.
 
