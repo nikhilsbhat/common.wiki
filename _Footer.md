@@ -1,1 +1,0 @@
-[next>](https://github.com/nikhilsbhat/common/wiki/Content)
